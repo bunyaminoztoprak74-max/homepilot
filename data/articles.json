@@ -9038,5 +9038,414 @@
       }
     ],
     "sortOrder": 180
+  },
+  {
+    "slug": "bluetti-apex-300-vs-ecoflow-delta-pro-3",
+    "title": "BLUETTI Apex 300 vs EcoFlow Delta Pro 3: Which 120V/240V Whole-Home Backup Wins in 2026?",
+    "category": "power-stations",
+    "description": "Compare BLUETTI Apex 300 (2,765Wh expandable, 3,840W, 0ms UPS) vs EcoFlow Delta Pro 3 (4,096Wh, 4,000W) on $/Wh cost, weight, transfer switch wiring, and expansion packs.",
+    "updatedAt": "2026-11-24",
+    "author": "HomePilot Editorial Team",
+    "authorSlug": "homepilot-editorial-team",
+    "relatedProducts": [],
+    "body": [
+      "Homeowners shopping for a 120V/240V split-phase portable home backup system in 2026 almost always narrow their final choice down to the BLUETTI Apex 300 and the EcoFlow Delta Pro 3. Both deliver high-surge pure-sine output capable of feeding a 30-amp manual transfer switch, deep-well pump, or basement sump pump without paying $15,000+ for hardwired wall batteries.",
+      "The biggest structural difference is modular weight versus single-chassis bulk. EcoFlow packs 4,096Wh into a ~114-pound wheeled suitcase that requires two adults to carry up basement stairs. BLUETTI engineered the Apex 300 around a lighter, denser 2,765Wh base inverter module delivering 3,840W continuous (7,680W surge) and 0ms seamless UPS switchover—allowing you to carry each module separately and add a B300K expansion battery to reach 5,530Wh+ for roughly the same street budget.",
+      "If you run sensitive home-office workstations, NAS drives, or medical CPAP equipment alongside home circuits, the Apex 300's 0ms online-grade UPS switchover prevents voltage dips during grid brownouts. Meanwhile, adding 400W to 800W of solar panels replenishes 1,300Wh to 2,600Wh per sunny day.",
+      "Before ordering either ecosystem, plug your exact critical circuits (refrigerator, freezer, gas furnace blower, sump pump, and router) into our interactive Outage Sizing Calculator below to verify continuous watt-hours and check live reader discount codes (including extra 5% code AFF5OFF on Apex 300 bundles)."
+    ],
+    "internalLinks": [
+      {
+        "label": "Compare Runtime Live in 72h Outage Calculator",
+        "href": "/power-calculator?preset=72h"
+      },
+      {
+        "label": "BLUETTI Apex 300 vs Elite 300",
+        "href": "/blog/bluetti-apex-300-vs-elite-300-home-backup-guide"
+      },
+      {
+        "label": "30-Amp Manual Transfer Switch Wiring Guide",
+        "href": "/blog/30-amp-manual-transfer-switch-portable-power-station-guide"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does BLUETTI Apex 300 output 240V split-phase power?",
+        "answer": "Yes. Apex 300 supports both 120V standard household loads and 240V split-phase configurations for well pumps, transfer switches, and heavy appliances."
+      },
+      {
+        "question": "Which costs less for 5.5kWh of total LiFePO4 storage?",
+        "answer": "Pairing an Apex 300 with a B300K expansion pack (5,530Wh total) frequently undercuts competing 4kWh–6kWh bundles on a dollar-per-watt-hour basis, especially when stacking reader code AFF5OFF."
+      }
+    ],
+    "sortOrder": 181
+  },
+  {
+    "slug": "bluetti-elite-200-v2-vs-anker-solix-c2000",
+    "title": "BLUETTI Elite 200 V2 vs Anker SOLIX 2,000Wh Tier: Real Refrigerator Runtime & Cycle Life",
+    "category": "power-stations",
+    "description": "Side-by-side comparison of BLUETTI Elite 200 V2 (2,073Wh, 2,600W, 6,000+ cycles, ~10W idle) vs competing 2kWh LiFePO4 power stations for storm outages and RV camping.",
+    "updatedAt": "2026-11-24",
+    "author": "HomePilot Editorial Team",
+    "authorSlug": "homepilot-editorial-team",
+    "relatedProducts": [],
+    "body": [
+      "In the 2,000Wh sweet-spot class, headline battery capacity rarely tells the whole story. Two hidden engineering specs decide whether your refrigerator makes it through a full 24-hour blackout or dies at hour 19: continuous AC inverter idle consumption and LiFePO4 cell longevity.",
+      "According to official user documentation, the BLUETTI Elite 200 V2 holds internal self-consumption around ~10W (3W in standby), whereas older 2,000W–2,400W inverters often waste 20W to 26W just staying energized while waiting for your refrigerator thermostat to cycle on. Over 24 hours, saving 12W of idle draw preserves nearly 300Wh—adding roughly 3.5 to 4 extra hours of cold-food protection.",
+      "Cell chemistry is the second differentiator: BLUETTI upgraded the Elite 200 V2 to automotive-grade prismatic LiFePO4 cells rated for 6,000+ cycles to 80% capacity—roughly double the 3,000-to-4,000 cycle rating common on standard 2kWh competitors—while keeping continuous pure-sine output at 2,600W.",
+      "Use our free Outage Calculator below to test your refrigerator, CPAP, and Wi-Fi router against the 2,073Wh Elite 200 V2 and check current bundle promotions with extra 5% code AFFEV5%."
+    ],
+    "internalLinks": [
+      {
+        "label": "Test 24-Hour Fridge Runtime in Calculator",
+        "href": "/power-calculator?preset=24h"
+      },
+      {
+        "label": "BLUETTI Elite 200 V2 vs AC200L",
+        "href": "/blog/bluetti-elite-200-v2-vs-ac200l-comparison"
+      },
+      {
+        "label": "What size power station runs a refrigerator?",
+        "href": "/blog/what-size-power-station-to-run-a-refrigerator"
+      }
+    ],
+    "faq": [
+      {
+        "question": "How long will BLUETTI Elite 200 V2 run a full-size refrigerator?",
+        "answer": "On a modern Energy Star refrigerator averaging 60W–70W plus ~10W–12W inverter overhead, the 2,073Wh Elite 200 V2 delivers roughly 23 to 26 hours on a single charge."
+      },
+      {
+        "question": "Can I use solar panels while running my fridge on Elite 200 V2?",
+        "answer": "Yes. Pass-through MPPT solar charging up to 1,000W lets you recharge during daylight while keeping AC outlets active."
+      }
+    ],
+    "sortOrder": 182
+  },
+  {
+    "slug": "bluetti-elite-100-v2-vs-jackery-explorer-1000-v2",
+    "title": "BLUETTI Elite 100 V2 vs Jackery Explorer 1000 v2: Best 1,000Wh Portable Power Station (2026)",
+    "category": "power-stations",
+    "description": "Compare BLUETTI Elite 100 V2 (1,024Wh, 1,800W, 10ms UPS) vs Jackery Explorer 1000 v2 (1,070Wh, 1,500W) for overnight outages, CPAP backup, Starlink, and camping.",
+    "updatedAt": "2026-11-24",
+    "author": "HomePilot Editorial Team",
+    "authorSlug": "homepilot-editorial-team",
+    "relatedProducts": [],
+    "body": [
+      "If your budget is under $650 and you want a lightweight ~25-pound grab-and-go battery for overnight storms, camping, Starlink, or bedroom CPAP backup, the 1,000Wh LiFePO4 class comes down to the BLUETTI Elite 100 V2 (1,024Wh) and the Jackery Explorer 1000 v2 (1,070Wh).",
+      "While both weigh roughly half as much as 2kWh cubes, the BLUETTI Elite 100 V2 pulls ahead on two technical specs that matter indoors: it delivers 1,800W continuous pure-sine output (300W higher than Jackery's 1,500W rating, giving extra headroom for coffee makers, microwaves, and refrigerator compressor surges) and features a rapid 10ms UPS switchover mode so desktop PCs, fiber modems, and NAS servers never reboot when utility power drops.",
+      "Be realistic about 1kWh physics before buying either box: after 85% DC-to-AC conversion efficiency and continuous inverter tare draw, 1,024Wh covers a full-size kitchen refrigerator for roughly 11 to 12.5 hours overnight. If you need 24+ hours without solar recharging, step up to the 2,073Wh Elite 200 V2.",
+      "Model your exact overnight wattage in our free calculator and test reader code ELITE5OFF on eligible BLUETTI Elite 100 V2 bundles."
+    ],
+    "internalLinks": [
+      {
+        "label": "Open Overnight Outage Sizing Calculator",
+        "href": "/power-calculator?preset=24h"
+      },
+      {
+        "label": "What size power station runs a refrigerator?",
+        "href": "/blog/what-size-power-station-to-run-a-refrigerator"
+      },
+      {
+        "label": "CPAP Battery Backup Runtime Guide",
+        "href": "/blog/what-size-power-station-for-cpap-camping-and-outages"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Will a 1,000Wh power station run a refrigerator for 24 hours?",
+        "answer": "Usually no—expect 11 to 13 hours on a standard household fridge unless you cycle the fridge off overnight or attach a 200W solar panel during the day."
+      },
+      {
+        "question": "Is 10ms UPS fast enough for desktop computers and Wi-Fi routers?",
+        "answer": "Yes. Standard ATX computer power supplies hold voltage for ~16–20ms (ATX spec), so a 10ms switchover keeps PCs and routers online without rebooting."
+      }
+    ],
+    "sortOrder": 183
+  },
+  {
+    "slug": "what-size-power-station-for-cpap-camping-and-outages",
+    "title": "What Size Battery Backup Runs a CPAP Machine All Night? (Heated Humidifier vs DC Math)",
+    "category": "power-stations",
+    "description": "Exact watt-hour math for ResMed AirSense 10/11 and Philips CPAP machines during 1-to-5 night power outages and camping trips: AC vs 12V/24V DC adapter runtime.",
+    "updatedAt": "2026-11-24",
+    "author": "HomePilot Editorial Team",
+    "authorSlug": "homepilot-editorial-team",
+    "relatedProducts": [],
+    "body": [
+      "Anyone relying on a CPAP or BiPAP machine knows a midnight power outage immediately ruins sleep—yet CPAP battery runtime varies by up to 400% depending on two simple settings: whether you leave the heated humidifier and heated tubing turned on, and whether you plug into the AC wall outlet or a 12V/24V DC car-socket converter.",
+      "With heated humidifier and heated hose enabled on a standard AC brick, a ResMed AirSense 10 or 11 typically averages 40W to 55W—consuming roughly 360Wh to 440Wh over an 8-hour night once you include AC inverter idle overhead. Turn off the heated humidifier/tube and switch to a regulated 12V/24V DC adapter (letting you turn the power station's AC inverter completely OFF!), and power draw drops to just 8W–15W—only 70Wh to 120Wh per night!",
+      "That means a 1,024Wh BLUETTI Elite 100 V2 covers 2 full nights on full AC heat/humidity—or 7 to 9 nights on DC mode with humidity off. If you want to power BOTH your bedroom CPAP and your kitchen refrigerator during a multi-day storm, step up to the 2,073Wh Elite 200 V2.",
+      "Check your exact CPAP + refrigerator runtime in our free calculator below."
+    ],
+    "internalLinks": [
+      {
+        "label": "Calculate CPAP + Fridge Runtime Now",
+        "href": "/power-calculator?preset=24h"
+      },
+      {
+        "label": "BLUETTI Elite 100 V2 vs Jackery 1000 v2",
+        "href": "/blog/bluetti-elite-100-v2-vs-jackery-explorer-1000-v2"
+      },
+      {
+        "label": "72-Hour Blackout Sizing Guide",
+        "href": "/blog/72-hour-blackout-battery-calculator-guide"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does a CPAP machine switch seamlessly onto battery if power goes out while sleeping?",
+        "answer": "Yes—plugging your CPAP into a power station with built-in UPS pass-through (such as Elite 100 V2 or Elite 200 V2) keeps therapy running automatically if grid power fails at 2 AM."
+      },
+      {
+        "question": "Why does DC power give 3x more CPAP nights than AC outlets?",
+        "answer": "Using a 12V/24V DC CPAP cord bypasses both the CPAP's AC power brick and the power station's internal DC-to-AC inverter, eliminating 12W–20W of continuous conversion overhead."
+      }
+    ],
+    "sortOrder": 184
+  },
+  {
+    "slug": "how-to-power-a-gas-furnace-during-winter-power-outage",
+    "title": "How to Power a Gas Furnace & Combi-Boiler With a Portable Power Station in a Winter Blackout",
+    "category": "power-stations",
+    "description": "Don't freeze when the grid fails: learn why gas furnaces need electricity, ECM vs PSC blower motor surge watts, neutral-ground bonding, and exact 24h–72h battery sizing.",
+    "updatedAt": "2026-11-24",
+    "author": "HomePilot Editorial Team",
+    "authorSlug": "homepilot-editorial-team",
+    "relatedProducts": [],
+    "body": [
+      "During winter ice storms and polar vortex grid emergencies, homeowners with natural gas, propane, or heating-oil furnaces are often shocked to discover their heat shuts off completely during a blackout. While gas supplies the thermal BTUs, the ignition control board, draft inducer fan, and main air-handler blower motor require 120V AC (or 230V AC on European hydronic combi-boilers)—and running portable electric space heaters at 1,500W drains any battery in under two hours.",
+      "Powering your existing gas furnace or boiler uses 70% to 90% less electricity than space heaters! A European hydronic gas combi-boiler + circulation pump draws only 80W to 140W continuously, while a North American forced-air gas furnace blower draws 350W to 600W while actively blowing (cycling roughly 30%–45% of each hour, or ~180W–250W averaged over 24 hours) with a 1,200W to 1,800W startup surge.",
+      "Because furnaces are hardwired to a dedicated breaker rather than a wall plug, have an electrician install an inexpensive single-circuit EZ-Generator Switch or a 6-circuit manual transfer switch, and verify whether your furnace flame sensor requires a neutral-ground bonding plug when running on a floating-neutral portable power station.",
+      "Test the 1-Click Winter Freeze Preset in our calculator below to size your furnace blower + refrigerator + Wi-Fi for 24 to 72 hours."
+    ],
+    "internalLinks": [
+      {
+        "label": "Load 1-Click 72h Winter Freeze Calculator Preset",
+        "href": "/power-calculator?preset=winter"
+      },
+      {
+        "label": "BLUETTI Apex 300 vs Elite 300",
+        "href": "/blog/bluetti-apex-300-vs-elite-300-home-backup-guide"
+      },
+      {
+        "label": "30-Amp Manual Transfer Switch Guide",
+        "href": "/blog/30-amp-manual-transfer-switch-portable-power-station-guide"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Why does my gas furnace blink an ignition fault code on a portable power station?",
+        "answer": "Many modern gas furnace flame-rectification sensors check for a bonded neutral-to-ground reference. When plugged directly into an unbonded portable inverter (not via a home panel transfer switch that uses the main panel's bond), a UL-approved neutral-ground bonding plug resolves the fault—always follow NEC and manufacturer instructions."
+      },
+      {
+        "question": "What size battery runs a gas furnace overnight?",
+        "answer": "Expect ~2,000Wh to 2,800Wh per 12-hour freezing night for a forced-air blower plus refrigerator, making a 2.7kWh–5.5kWh expandable station (like BLUETTI Apex 300) ideal."
+      }
+    ],
+    "sortOrder": 185
+  },
+  {
+    "slug": "best-battery-backup-for-sump-pump-basement-flooding",
+    "title": "Best Portable Power Station for a Sump Pump (1/3 HP & 1/2 HP Locked-Rotor Surge Math)",
+    "category": "power-stations",
+    "description": "Prevent $15,000 basement flood damage during severe storms: calculate 1/3 HP and 1/2 HP sump pump startup surge (LRA) vs running watts and UPS switchover.",
+    "updatedAt": "2026-11-24",
+    "author": "HomePilot Editorial Team",
+    "authorSlug": "homepilot-editorial-team",
+    "relatedProducts": [],
+    "body": [
+      "Severe thunderstorms knock out utility power at the exact moment torrential rain overwhelms basement perimeter drains—and traditional lead-acid marine sump backup batteries often corrode or fail silently after two years. Modern LiFePO4 portable power stations with automatic UPS pass-through solve this cleanly, provided you size for locked-rotor startup amps (LRA) rather than running watts.",
+      "A typical 1/3 HP submersible sump pump draws ~750W–850W while pumping, while a 1/2 HP pump draws ~1,000W–1,100W. Because the pump only runs for 15 to 30 seconds every few minutes, its 24-hour *average* energy consumption is surprisingly modest (~80W–150W average, or 1,900Wh–3,600Wh per day). However, the instant the float switch snaps on against head pressure, the inductive motor spikes to 2,200W–3,600W!",
+      "Never rely on 'Power Lifting' or voltage-reduction modes for sump pumps—dropping voltage on an inductive motor stalls the impeller. Choose a station with true pure-sine surge headroom: BLUETTI Elite 200 V2 (2,600W continuous / 3,900W surge) handles most 1/3 HP pumps, while BLUETTI Apex 300 (3,840W continuous / 7,680W surge, 0ms UPS) handles heavy 1/2 HP and 3/4 HP pumps effortlessly."
+    ],
+    "internalLinks": [
+      {
+        "label": "Check Sump Pump Surge + Runtime in Calculator",
+        "href": "/power-calculator?preset=winter"
+      },
+      {
+        "label": "BLUETTI Apex 300 vs EcoFlow Delta Pro 3",
+        "href": "/blog/bluetti-apex-300-vs-ecoflow-delta-pro-3"
+      },
+      {
+        "label": "72-Hour Blackout Sizing Guide",
+        "href": "/blog/72-hour-blackout-battery-calculator-guide"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I leave my sump pump plugged into a LiFePO4 power station 24/7 in UPS mode?",
+        "answer": "Yes—units with dedicated UPS pass-through feed grid power directly to the pump while utility power is up and switch to battery in 0–15ms during an outage."
+      },
+      {
+        "question": "Why does 'Power Lifting' mode fail on sump pumps?",
+        "answer": "Power Lifting / X-Boost lowers AC voltage to keep resistive heating elements (hair dryers, kettles) under current limits, which starves inductive pump motors of starting torque."
+      }
+    ],
+    "sortOrder": 186
+  },
+  {
+    "slug": "best-apartment-battery-backup-when-generators-are-banned",
+    "title": "72-Hour Apartment & Condo Blackout Kit: Silent Indoor Backup Power When Gas Generators Are Illegal",
+    "category": "power-stations",
+    "description": "Renting an apartment, flat, or high-rise condo? Build a 100% silent, zero-fume 72-hour indoor LiFePO4 battery and window/balcony solar backup system.",
+    "updatedAt": "2026-11-24",
+    "author": "HomePilot Editorial Team",
+    "authorSlug": "homepilot-editorial-team",
+    "relatedProducts": [],
+    "body": [
+      "Over 35% of North American households and nearly half of European urban residents live in apartments, flats, or HOA townhomes where gasoline and propane generators are strictly illegal on balconies, patios, and indoor hallways due to fatal carbon monoxide buildup and fire codes.",
+      "Building a silent 72-hour indoor blackout kit requires three smart adjustments. First, pick prismatic LiFePO4 battery chemistry (zero fumes, thermal stability, 6,000+ cycles) in a single-person liftable footprint—specifically the 2,073Wh BLUETTI Elite 200 V2 or 3,014Wh BLUETTI Elite 300 in 120V regions, or 230V ALLPOWERS portable / BS2500 PRO Balcony Solar storage in Europe.",
+      "Second, power your Wi-Fi fiber ONT, router, phones, and work laptops exclusively via 12V DC and 100W USB-C PD ports so you aren't burning AC inverter tare watts all day. Third, use cyclic cooling on your fridge (2 hours running, 2 hours shut with frozen water bottles) paired with a 200W–400W folding solar panel clipped inside a sunny south/west balcony.",
+      "Tap the 1-Click Apartment 72h Preset in our calculator below to get your exact indoor watt-hour requirement."
+    ],
+    "internalLinks": [
+      {
+        "label": "Open 1-Click Apartment 72h Calculator Preset",
+        "href": "/power-calculator?preset=apartment"
+      },
+      {
+        "label": "230V Europe & UK Balcony Solar Blackout Guide",
+        "href": "/blog/230v-europe-uk-72-hour-blackout-power-station-guide"
+      },
+      {
+        "label": "BLUETTI Elite 200 V2 vs AC200L",
+        "href": "/blog/bluetti-elite-200-v2-vs-ac200l-comparison"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Are LiFePO4 portable power stations safe inside a studio apartment or bedroom?",
+        "answer": "Yes. LiFePO4 battery stations produce zero carbon monoxide or exhaust fumes and require no fuel storage."
+      },
+      {
+        "question": "Do solar panels work through closed double-pane apartment windows?",
+        "answer": "Low-E coated glass blocks 40%–70% of solar output; whenever safe and permitted, open the window sash or hang folding panels on an exterior sun-facing balcony railing."
+      }
+    ],
+    "sortOrder": 187
+  },
+  {
+    "slug": "230v-europe-uk-72-hour-blackout-power-station-guide",
+    "title": "Europe & UK 72-Hour Blackout Preparedness Guide: 230V LiFePO4 Power Stations vs Balkonkraftwerk Storage",
+    "category": "power-stations",
+    "description": "Sizing 230V/50Hz Schuko & UK backup batteries for the EU 72-hour civil readiness standard: refrigerators, gas combi-boilers, and BS2500/BS5000 Balcony Solar storage.",
+    "updatedAt": "2026-11-24",
+    "author": "HomePilot Editorial Team",
+    "authorSlug": "homepilot-editorial-team",
+    "relatedProducts": [],
+    "body": [
+      "Following the European Commission's 27-nation 72-hour household preparedness strategy and UK national resilience advisories, demand for 230V/50Hz home battery backup across Germany, France, the Netherlands, Scandinavia, Spain, Italy, and the UK has surged. While electrical energy math in Watt-hours (Wh) is identical on 230V and 120V grids, European households have two distinct hardware paths.",
+      "Path 1 is a standalone 230V AC portable LiFePO4 power station (1.5kWh to 3.5kWh with Schuko or UK BS1363 sockets), which wheels directly next to your fridge-freezer, fiber router, and 230V hydronic gas combi-boiler—requiring zero electrician installation or landlord approval.",
+      "Path 2—unique to European apartment and home owners—is IP65 weatherproof Balcony Solar storage (Balkonkraftwerk, such as the 2.5kWh ALLPOWERS BS2500 PRO or 5kWh BS5000 PRO). Unlike an emergency-only box sitting in a cupboard, a balcony solar battery offsets expensive daytime and evening kWh tariffs 365 days a year while keeping 2.5kWh–5kWh of LiFePO4 reserve on your balcony.",
+      "Use our 120V/230V Outage Calculator below and claim reader code APBF10 (extra 10% OFF) on official European, UK, and Australian 230V warehouse stock."
+    ],
+    "internalLinks": [
+      {
+        "label": "Open 72h EU & UK 230V Sizing Calculator",
+        "href": "/power-calculator?preset=72h"
+      },
+      {
+        "label": "Apartment No-Gas 72h Blackout Guide",
+        "href": "/blog/best-apartment-battery-backup-when-generators-are-banned"
+      },
+      {
+        "label": "Winter Combi-Boiler & Heating Backup Math",
+        "href": "/blog/how-to-power-a-gas-furnace-during-winter-power-outage"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Can I order a US 120V power station for use in Europe or the UK?",
+        "answer": "No—US units output 120V/60Hz with NEMA outlets. Always order from a regional 230V/50Hz EU, UK, or Australian storefront (our /go/allpowers-eu link routes directly to 230V local EU stock)."
+      },
+      {
+        "question": "How many watts does a European gas combi-boiler draw during a power cut?",
+        "answer": "Most condensing gas combi-boilers draw only 65W to 130W for their fan, electronics, and central-heating circulation pump—making them very easy to run for 24–48+ hours on a 2kWh–3kWh LiFePO4 battery."
+      }
+    ],
+    "sortOrder": 188
+  },
+  {
+    "slug": "30-amp-manual-transfer-switch-portable-power-station-guide",
+    "title": "Smart Home Panel vs $350 Manual Transfer Switch: The Smartest Way to Wire a Power Station to Your House",
+    "category": "power-stations",
+    "description": "Skip $4,500 proprietary smart subpanel installs. Learn how a UL-listed 30A manual transfer switch connects a BLUETTI Apex 300 to 6–10 critical home circuits.",
+    "updatedAt": "2026-11-24",
+    "author": "HomePilot Editorial Team",
+    "authorSlug": "homepilot-editorial-team",
+    "relatedProducts": [],
+    "body": [
+      "Running heavy extension cords through cracked windows or garage doors during an ice storm is inconvenient and doesn't reach hardwired loads like gas furnaces, well pumps, or kitchen ceiling lights. Yet many homeowners hesitate when electricians quote $3,500 to $5,000 to install a proprietary brand-locked 'Smart Home Panel'.",
+      "There is a far cleaner, vendor-neutral engineering alternative: a standard UL-listed 6-to-10 circuit 30-amp manual transfer switch (such as a Reliance Controls Pro/Tran 2) or a mechanical main-breaker interlock kit installed by a licensed electrician for roughly $350 to $850 total.",
+      "With a standard NEMA L14-30P / TT-30 inlet box, you are never locked into a single battery manufacturer's cloud app or proprietaryfirmware. You simply wheel a high-output station like the 3,840W 120V/240V BLUETTI Apex 300 up to the inlet, plug in one heavy cord, flip your 6 critical circuit rockers from LINE to GEN, and power your fridge, furnace, Wi-Fi, and bedroom outlets cleanly.",
+      "Size your exact 6-circuit load in our Outage Calculator below before calling your electrician."
+    ],
+    "internalLinks": [
+      {
+        "label": "Size Your 6–10 Critical Circuits in Calculator",
+        "href": "/power-calculator?preset=72h"
+      },
+      {
+        "label": "BLUETTI Apex 300 vs EcoFlow Delta Pro 3",
+        "href": "/blog/bluetti-apex-300-vs-ecoflow-delta-pro-3"
+      },
+      {
+        "label": "Gas Furnace Winter Backup Wiring Guide",
+        "href": "/blog/how-to-power-a-gas-furnace-during-winter-power-outage"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I need a 120V or 240V power station for a 6-circuit manual transfer switch?",
+        "answer": "If all 6 selected circuits are single-pole 120V (fridge, lights, router, gas furnace) and contain no Multi-Wire Branch Circuits (MWBCs), a 120V 30A setup works; if you have MWBCs or a 240V well pump, you MUST use a true 120V/240V split-phase source like the Apex 300 hub."
+      },
+      {
+        "question": "Can I take my battery with me if we sell the house?",
+        "answer": "Yes—unlike a $15,000 hardwired wall battery bolted to the garage, the power station unplugs in 5 seconds and moves with you, while the standard 30A transfer switch adds resale value for the next homeowner."
+      }
+    ],
+    "sortOrder": 189
+  },
+  {
+    "slug": "bluetti-elite-300-review-3kwh-runtime-calculator",
+    "title": "BLUETTI Elite 300 Buyer’s Guide (2026): Real 3,014Wh Runtime for Refrigerators, Freezers & RVs",
+    "category": "power-stations",
+    "description": "Deep dive into the compact 3,014Wh / 2,400W BLUETTI Elite 300 portable power station: real runtime math on fridge + chest freezer loads vs 2kWh and modular tiers.",
+    "updatedAt": "2026-11-24",
+    "author": "HomePilot Editorial Team",
+    "authorSlug": "homepilot-editorial-team",
+    "relatedProducts": [],
+    "body": [
+      "For years, portable power station buyers faced an awkward gap: 2,000Wh stations ran out around the 24-hour mark if you added a garage chest freezer alongside your kitchen refrigerator, while stepping up to 3,600Wh+ stations meant lugging a 100-pound rolling beast.",
+      "The 3,014Wh BLUETTI Elite 300 closes that gap by packing three full kilowatt-hours of high-density LiFePO4 cells, a 2,400W continuous (4,800W lifting/surge) pure-sine inverter, and 10ms UPS switchover into a footprint barely larger than older 2kWh units.",
+      "After deducting DC-to-AC conversion reserve and ~14W continuous inverter overhead, 3,014Wh delivers roughly 34 to 38 hours on a single refrigerator + Wi-Fi router, or a solid 24 to 27 hours running BOTH a kitchen refrigerator and a basement chest freezer simultaneously—with zero external expansion cables.",
+      "Compare the Elite 300 side by side against the Elite 200 V2 and expandable Apex 300 on your exact household watts in our calculator below (and test sitewide 5% code AFF5OFF at checkout)."
+    ],
+    "internalLinks": [
+      {
+        "label": "Compare Elite 300 Runtime Live in Calculator",
+        "href": "/power-calculator?preset=72h"
+      },
+      {
+        "label": "BLUETTI Apex 300 vs Elite 300 Comparison",
+        "href": "/blog/bluetti-apex-300-vs-elite-300-home-backup-guide"
+      },
+      {
+        "label": "What size power station runs a refrigerator?",
+        "href": "/blog/what-size-power-station-to-run-a-refrigerator"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Should I buy BLUETTI Elite 300 or Apex 300?",
+        "answer": "Buy Elite 300 if you want maximum single-box 120V plug-and-play runtime (3,014Wh) at a lower price and weight; buy Apex 300 if you need 3,840W heavy motor surge, 240V split-phase, or modular B300K expansion."
+      },
+      {
+        "question": "Does Elite 300 support fast wall and solar charging?",
+        "answer": "Yes, fast AC turbo charging brings it from 0% to 80% in roughly an hour when storm warnings are issued."
+      }
+    ],
+    "sortOrder": 190
   }
 ]
