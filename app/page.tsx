@@ -83,7 +83,7 @@ export default function Home() {
       <section className="border-b border-emerald-200 bg-emerald-950 text-white">
         <div className="mx-auto flex max-w-7xl flex-col items-start justify-between gap-4 px-5 py-4 sm:flex-row sm:items-center sm:px-6 lg:px-8">
           <div>
-            <p className="text-xs font-bold uppercase tracking-widest text-emerald-300">Black Friday 2026 • Stackable 5%–10% Reader Codes</p>
+            <p className="text-xs font-bold uppercase tracking-widest text-emerald-300">Cyber Week &amp; Winter Backup Deals • Stackable 5%–10% Reader Codes</p>
             <p className="text-sm font-medium text-emerald-50">
               Sizing a home backup battery for your fridge, CPAP, or sump pump? Use <code className="rounded bg-emerald-800 px-1.5 py-0.5 font-mono text-xs text-white">AFF5OFF</code> (US/CA) or <code className="rounded bg-emerald-800 px-1.5 py-0.5 font-mono text-xs text-white">APBF10</code> (EU/UK/AU 230V).
             </p>
@@ -93,7 +93,7 @@ export default function Home() {
               ⚡ Open 72h Calculator
             </Link>
             <a className="rounded-full border border-emerald-400 px-4 py-2 text-xs font-bold text-white transition hover:bg-emerald-800" href="/go/bluetti-5off?src=calc" rel="nofollow sponsored">
-              Claim Black Friday + 5% →
+              Claim Cyber Week + 5% →
             </a>
           </div>
         </div>
